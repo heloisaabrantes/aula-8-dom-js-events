@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap');
+
+.titulo {
+    color:darkslategray;
+    font-size: 5rem;
+    font-family: "Gravitas One", serif;
+    
+}
+
+h1:hover{
+    cursor: pointer;
+}
+
+.active{
+    color:red;
+    font-size: 7rem;
+}
